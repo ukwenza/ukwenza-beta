@@ -1,0 +1,26 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section">
+    <h1>Marketplace</h1>
+
+    <div class="card-grid">
+        {% for service in services %}
+        <div class="service-card">
+            <h2>{{ service.title }}</h2>
+            <p>{{ service.description }}</p>
+
+            <div class="card-meta">
+                <span>{{ service.location }}</span>
+                <span>{{ service.price }}</span>
+            </div>
+
+            <div class="provider-tag">
+                {{ service.provider_name }}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

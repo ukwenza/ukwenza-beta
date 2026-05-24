@@ -1,0 +1,20 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="profile-container">
+    <img class="profile-image" src="{{ provider.image }}" alt="{{ provider.name }}">
+
+    <div class="profile-content">
+        <h1>{{ provider.name }}</h1>
+        <h3>{{ provider.profession }}</h3>
+
+        <p>{{ provider.bio }}</p>
+
+        <div class="profile-meta">
+            <span>{{ provider.location }}</span>
+            <span>{{ provider.rate }}</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

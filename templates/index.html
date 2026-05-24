@@ -1,0 +1,51 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>South Africa's Creative Marketplace</h1>
+        <p>
+            Find musicians, producers, artist managers, session players,
+            labels and consultants near you.
+        </p>
+
+        <a href="/marketplace" class="btn-primary">
+            Explore Marketplace
+        </a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Popular Services</h2>
+
+    <div class="card-grid">
+        {% for service in services %}
+        <div class="service-card">
+            <h3>{{ service.title }}</h3>
+            <p>{{ service.description }}</p>
+
+            <div class="card-meta">
+                <span>{{ service.location }}</span>
+                <span>{{ service.price }}</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="section">
+    <h2>Featured Providers</h2>
+
+    <div class="provider-grid">
+        {% for provider in providers %}
+        <div class="provider-card">
+            <img src="{{ provider.image }}" alt="{{ provider.name }}">
+            <h3>{{ provider.name }}</h3>
+            <p>{{ provider.profession }}</p>
+            <span>{{ provider.location }}</span>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,23 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="form-section">
+    <form method="POST" class="provider-form">
+        <h1>Become a Provider</h1>
+
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="text" name="profession" placeholder="Profession" required>
+        <input type="text" name="location" placeholder="Location" required>
+        <input type="text" name="rate" placeholder="Rate" required>
+        <input type="text" name="service_title" placeholder="Service Title" required>
+        <input type="text" name="image" placeholder="Image URL" required>
+
+        <textarea name="bio" placeholder="Tell us about yourself"></textarea>
+
+        <button type="submit" class="btn-primary">
+            Create Profile
+        </button>
+    </form>
+</section>
+{% endblock %}
